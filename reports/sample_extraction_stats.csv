@@ -1,0 +1,5 @@
+﻿company_name,stock_code,report_year,report_type,download_status,http_status,content_type,file_size_bytes,sha256,page_count,identity_confirmed,pages_with_text,blank_pages,text_success_rate,garbled_page_count,tables_kept,tables_with_title_keyword,methods
+中国再保险,01508.HK,2025,年度报告,成功,200,application/pdf,8205754,cfcd25105c0573e5d2c0e9dccd5deb9cf5ad5ea7528afe4a851b852e74f3c1a9,370,True,363,7,0.9811,0,19,17,text:19
+中国太保,601601.SH,2025,年度报告,成功,200,application/pdf,13107566,3787b6a6ec1bf480be2092e7bae156bd0f1d1b7f9f28bd9226d038951c788dee,310,True,307,3,0.9903,0,39,29,text:39
+中国平安,601318.SH,2025,年度报告,成功,200,application/pdf,9497402,860c455bbad9be59d3d1bf64bf683733feb79157212532df44b91d49a0b03c2a,370,True,368,2,0.9946,0,24,20,text:24
+友邦保险,01299.HK,2025,年度报告,成功,200,application/pdf,9157028,0cddef841305d33d00c7140d326d67605e098329046bf0fc1353987c05e6c752,363,True,363,0,1.0,4,23,20,lines:6;text:17

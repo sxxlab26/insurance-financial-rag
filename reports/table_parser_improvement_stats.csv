@@ -1,0 +1,5 @@
+﻿company_name,stock_code,report_year,original_tables,improved_passed,improved_review,improved_rejected,orig_tables_with_split_cells,orig_split_rows,orig_tables_with_side_text,cross_page_merged_tables,currency_confirmed,unit_confirmed,key_pages
+中国平安,601318.SH,2025,24,6,1,16,11,44,10,3,7,7,"187,188,189,190,191"
+中国太保,601601.SH,2025,39,6,13,19,19,72,24,2,7,7,"158,159,160,161"
+中国再保险,01508.HK,2025,19,6,0,13,2,11,2,2,6,6,"152,153,154,155,156"
+友邦保险,01299.HK,2025,23,6,4,10,6,31,9,3,10,10,"154,155,156,157,158,159,160,161"

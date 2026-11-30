@@ -1,0 +1,21 @@
+﻿company_name,report_period,source_url,http_status,content_type,is_pdf,validation_result
+中国人保,2025年度,http://static.cninfo.com.cn/finalpage/2026-03-27/1225037867.PDF,200,application/pdf,是,抽样验证：URL格式有效（无反斜杠、http/https）；HTTP 200；Content-Type=application/pdf。仅验证链接可达性与响应头，未下载PDF内容，无法据此确认文件即为对应报告。
+中国人保,2026年中期,http://static.cninfo.com.cn/finalpage/2026-08-29/1225531317.PDF,200,application/pdf,是,抽样验证：URL格式有效（无反斜杠、http/https）；HTTP 200；Content-Type=application/pdf。仅验证链接可达性与响应头，未下载PDF内容，无法据此确认文件即为对应报告。
+中国人寿,2025年度,http://static.cninfo.com.cn/finalpage/2026-03-26/1225030448.PDF,200,application/pdf,是,抽样验证：URL格式有效（无反斜杠、http/https）；HTTP 200；Content-Type=application/pdf。仅验证链接可达性与响应头，未下载PDF内容，无法据此确认文件即为对应报告。
+中国人寿,2026年中期,http://static.cninfo.com.cn/finalpage/2026-08-28/1225516873.PDF,200,application/pdf,是,抽样验证：URL格式有效（无反斜杠、http/https）；HTTP 200；Content-Type=application/pdf。仅验证链接可达性与响应头，未下载PDF内容，无法据此确认文件即为对应报告。
+中国再保险,2025年度,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0429/2026042901793_c.pdf,200,application/pdf,是,抽样验证：URL格式有效（无反斜杠、http/https）；HTTP 200；Content-Type=application/pdf。仅验证链接可达性与响应头，未下载PDF内容，无法据此确认文件即为对应报告。
+中国再保险,2026年中期,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0922/2026092200509_c.pdf,200,application/pdf,是,抽样验证：URL格式有效（无反斜杠、http/https）；HTTP 200；Content-Type=application/pdf。仅验证链接可达性与响应头，未下载PDF内容，无法据此确认文件即为对应报告。
+中国太保,2025年度,http://static.cninfo.com.cn/finalpage/2026-03-27/1225035569.PDF,200,application/pdf,是,抽样验证：URL格式有效（无反斜杠、http/https）；HTTP 200；Content-Type=application/pdf。仅验证链接可达性与响应头，未下载PDF内容，无法据此确认文件即为对应报告。
+中国太保,2026年中期,http://static.cninfo.com.cn/finalpage/2026-08-28/1225518250.PDF,200,application/pdf,是,抽样验证：URL格式有效（无反斜杠、http/https）；HTTP 200；Content-Type=application/pdf。仅验证链接可达性与响应头，未下载PDF内容，无法据此确认文件即为对应报告。
+中国太平,2025年度,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0428/2026042800581_c.pdf,200,application/pdf,是,抽样验证：URL格式有效（无反斜杠、http/https）；HTTP 200；Content-Type=application/pdf。仅验证链接可达性与响应头，未下载PDF内容，无法据此确认文件即为对应报告。
+中国太平,2026年中期,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0924/2026092400366_c.pdf,200,application/pdf,是,抽样验证：URL格式有效（无反斜杠、http/https）；HTTP 200；Content-Type=application/pdf。仅验证链接可达性与响应头，未下载PDF内容，无法据此确认文件即为对应报告。
+中国平安,2025年度,http://static.cninfo.com.cn/finalpage/2026-03-27/1225038263.PDF,200,application/pdf,是,抽样验证：URL格式有效（无反斜杠、http/https）；HTTP 200；Content-Type=application/pdf。仅验证链接可达性与响应头，未下载PDF内容，无法据此确认文件即为对应报告。
+中国平安,2026年中期,http://static.cninfo.com.cn/finalpage/2026-08-21/1225487480.PDF,200,application/pdf,是,抽样验证：URL格式有效（无反斜杠、http/https）；HTTP 200；Content-Type=application/pdf。仅验证链接可达性与响应头，未下载PDF内容，无法据此确认文件即为对应报告。
+众安在线,2025年度,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0428/2026042803176_c.pdf,200,application/pdf,是,抽样验证：URL格式有效（无反斜杠、http/https）；HTTP 200；Content-Type=application/pdf。仅验证链接可达性与响应头，未下载PDF内容，无法据此确认文件即为对应报告。
+众安在线,2026年中期,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0907/2026090701086_c.pdf,200,application/pdf,是,抽样验证：URL格式有效（无反斜杠、http/https）；HTTP 200；Content-Type=application/pdf。仅验证链接可达性与响应头，未下载PDF内容，无法据此确认文件即为对应报告。
+友邦保险,2025年度,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0415/2026041500898_c.pdf,200,application/pdf,是,抽样验证：URL格式有效（无反斜杠、http/https）；HTTP 200；Content-Type=application/pdf。仅验证链接可达性与响应头，未下载PDF内容，无法据此确认文件即为对应报告。
+友邦保险,2026年中期,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0907/2026090700522_c.pdf,200,application/pdf,是,抽样验证：URL格式有效（无反斜杠、http/https）；HTTP 200；Content-Type=application/pdf。仅验证链接可达性与响应头，未下载PDF内容，无法据此确认文件即为对应报告。
+新华保险,2025年度,http://static.cninfo.com.cn/finalpage/2026-03-28/1225047616.PDF,200,application/pdf,是,抽样验证：URL格式有效（无反斜杠、http/https）；HTTP 200；Content-Type=application/pdf。仅验证链接可达性与响应头，未下载PDF内容，无法据此确认文件即为对应报告。
+新华保险,2026年中期,http://static.cninfo.com.cn/finalpage/2026-08-27/1225511713.PDF,200,application/pdf,是,抽样验证：URL格式有效（无反斜杠、http/https）；HTTP 200；Content-Type=application/pdf。仅验证链接可达性与响应头，未下载PDF内容，无法据此确认文件即为对应报告。
+阳光保险,2025年度,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0427/2026042701602_c.pdf,200,application/pdf,是,抽样验证：URL格式有效（无反斜杠、http/https）；HTTP 200；Content-Type=application/pdf。仅验证链接可达性与响应头，未下载PDF内容，无法据此确认文件即为对应报告。
+阳光保险,2026年中期,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0924/2026092400441_c.pdf,200,application/pdf,是,抽样验证：URL格式有效（无反斜杠、http/https）；HTTP 200；Content-Type=application/pdf。仅验证链接可达性与响应头，未下载PDF内容，无法据此确认文件即为对应报告。

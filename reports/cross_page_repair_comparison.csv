@@ -1,0 +1,10 @@
+﻿review_id,source_jsonl_line,company_name,original_table_title,repaired_table_title,rows_before,rows_after,numeric_tokens_before,numeric_tokens_after,numeric_integrity,structure_annotations,split,pending_issues
+MR-001,2,中国平安,资产负债表/财务状况表,资产负债表/财务状况表,56,56,155,155,PASS,1,否,1
+MR-002,3,中国平安,利润表/收入表,利润表/收入表,58,58,146,146,PASS,1,否,0
+MR-003,4,中国平安,现金流量表,现金流量表,61,61,120,120,PASS,4,否,0
+MR-007,9,中国太保,资产负债表/财务状况表,资产负债表/财务状况表,46,46,125,125,PASS,2,否,0
+MR-008,10,中国太保,利润表/收入表,利润表/收入表,51,51,120,120,PASS,3,否,0
+MR-015,29,中国再保险,资产负债表/财务状况表,资产负债表/财务状况表,40,40,106,106,PASS,0,否,0
+MR-018,32,中国再保险,现金流量表,现金流量表,24,24,49,49,PASS,3,否,0
+MR-020,37,友邦保险,权益变动表,权益变动表,46,46,165,165,PASS,0,否,3
+MR-021,38,友邦保险,现金流量表,合併現金流量表 | 現金及現金等價物分析,38,38,84,84,PASS,0,是,1

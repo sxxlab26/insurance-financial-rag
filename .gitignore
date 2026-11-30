@@ -1,0 +1,76 @@
+# ===== 环境与密钥 =====
+.env
+.env.*
+!.env.example
+*.env
+*.key
+*.pem
+secrets/
+
+# ===== PDF 与原始下载物 =====
+*.pdf
+*.PDF
+data/pdfs/
+data/raw/
+data/downloads/
+downloads/
+
+# ===== 缓存与临时文件 =====
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.tmp
+*.temp
+
+# ===== 大型索引 / 向量库 =====
+*.faiss
+*.index
+*.ann
+*.hnsw
+*.npy
+*.npz
+*.bin
+*.onnx
+*.sqlite
+*.db
+chroma/
+chroma_db/
+vector_store/
+vectorstore/
+indices/
+embeddings/
+
+# ===== 浏览器自动化临时配置 =====
+reports/qa_test_artifacts/edge_cdp_profile/
+reports/qa_test_artifacts/edge_profile/
+qa_test_artifacts/edge_cdp_profile/
+qa_test_artifacts/edge_profile/
+
+# ===== GitHub 提交时不包含大型生成数据与索引（可由脚本重建） =====
+models/
+data/raw/
+data/processed/
+data/index/
+*.pkl
+*.safetensors
+reports/vector_test/
+reports/bm25_test/
+reports/extraction_compat_*.jsonl
+reports/chunking_compat_*.jsonl
+
+# ===== 日志 =====
+*.log
+logs/
+
+# ===== 例外：课程作业交付的一页结论 PDF =====
+!reports/project_conclusion_onepage.pdf
+
+# ===== 操作系统 =====
+.DS_Store
+Thumbs.db
+desktop.ini

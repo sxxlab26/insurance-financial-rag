@@ -1,0 +1,10 @@
+# 最终交付依赖（按当前验证环境记录版本）
+faiss-cpu==1.16.0
+sentence-transformers==6.3.0
+jieba==0.42.1
+rank-bm25==0.2.2
+streamlit==1.67.0
+numpy==2.5.5
+pymupdf==2.1
+pdfplumber==0.11.11
+Pillow==13.0.0

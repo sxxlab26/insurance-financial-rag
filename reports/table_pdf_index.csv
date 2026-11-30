@@ -1,0 +1,25 @@
+﻿review_id,company_name,pdf_file_name,pdf_path,pdf_page_numbers,page_number_note
+MR-001,中国平安,中国平安_2025_annual.pdf,data\raw\中国平安_2025_annual.pdf,187|188|189,当前仅记录 PDF 页码，未推断报告印刷页码
+MR-002,中国平安,中国平安_2025_annual.pdf,data\raw\中国平安_2025_annual.pdf,190|191,当前仅记录 PDF 页码，未推断报告印刷页码
+MR-003,中国平安,中国平安_2025_annual.pdf,data\raw\中国平安_2025_annual.pdf,194|195,当前仅记录 PDF 页码，未推断报告印刷页码
+MR-004,中国平安,中国平安_2025_annual.pdf,data\raw\中国平安_2025_annual.pdf,196,当前仅记录 PDF 页码，未推断报告印刷页码
+MR-005,中国平安,中国平安_2025_annual.pdf,data\raw\中国平安_2025_annual.pdf,197,当前仅记录 PDF 页码，未推断报告印刷页码
+MR-006,中国平安,中国平安_2025_annual.pdf,data\raw\中国平安_2025_annual.pdf,199,当前仅记录 PDF 页码，未推断报告印刷页码
+MR-007,中国太保,中国太保_2025_annual.pdf,data\raw\中国太保_2025_annual.pdf,158|159,当前仅记录 PDF 页码，未推断报告印刷页码
+MR-008,中国太保,中国太保_2025_annual.pdf,data\raw\中国太保_2025_annual.pdf,160|161,当前仅记录 PDF 页码，未推断报告印刷页码
+MR-009,中国太保,中国太保_2025_annual.pdf,data\raw\中国太保_2025_annual.pdf,163,当前仅记录 PDF 页码，未推断报告印刷页码
+MR-010,中国太保,中国太保_2025_annual.pdf,data\raw\中国太保_2025_annual.pdf,164,当前仅记录 PDF 页码，未推断报告印刷页码
+MR-011,中国太保,中国太保_2025_annual.pdf,data\raw\中国太保_2025_annual.pdf,165,当前仅记录 PDF 页码，未推断报告印刷页码
+MR-012,中国太保,中国太保_2025_annual.pdf,data\raw\中国太保_2025_annual.pdf,167,当前仅记录 PDF 页码，未推断报告印刷页码
+MR-013,中国再保险,中国再保险_2025_annual.pdf,data\raw\中国再保险_2025_annual.pdf,152,当前仅记录 PDF 页码，未推断报告印刷页码
+MR-014,中国再保险,中国再保险_2025_annual.pdf,data\raw\中国再保险_2025_annual.pdf,153,当前仅记录 PDF 页码，未推断报告印刷页码
+MR-015,中国再保险,中国再保险_2025_annual.pdf,data\raw\中国再保险_2025_annual.pdf,154|155|156,当前仅记录 PDF 页码，未推断报告印刷页码
+MR-016,中国再保险,中国再保险_2025_annual.pdf,data\raw\中国再保险_2025_annual.pdf,157,当前仅记录 PDF 页码，未推断报告印刷页码
+MR-017,中国再保险,中国再保险_2025_annual.pdf,data\raw\中国再保险_2025_annual.pdf,158,当前仅记录 PDF 页码，未推断报告印刷页码
+MR-018,中国再保险,中国再保险_2025_annual.pdf,data\raw\中国再保险_2025_annual.pdf,159|160,当前仅记录 PDF 页码，未推断报告印刷页码
+MR-019,友邦保险,友邦保险_2025_annual.pdf,data\raw\友邦保险_2025_annual.pdf,154,当前仅记录 PDF 页码，未推断报告印刷页码
+MR-020,友邦保险,友邦保险_2025_annual.pdf,data\raw\友邦保险_2025_annual.pdf,158|159,当前仅记录 PDF 页码，未推断报告印刷页码
+MR-021,友邦保险,友邦保险_2025_annual.pdf,data\raw\友邦保险_2025_annual.pdf,160|161,当前仅记录 PDF 页码，未推断报告印刷页码
+MR-022,友邦保险,友邦保险_2025_annual.pdf,data\raw\友邦保险_2025_annual.pdf,197,当前仅记录 PDF 页码，未推断报告印刷页码
+MR-023,友邦保险,友邦保险_2025_annual.pdf,data\raw\友邦保险_2025_annual.pdf,200,当前仅记录 PDF 页码，未推断报告印刷页码
+MR-024,友邦保险,友邦保险_2025_annual.pdf,data\raw\友邦保险_2025_annual.pdf,202,当前仅记录 PDF 页码，未推断报告印刷页码
